@@ -1,0 +1,128 @@
+/* Base navbar */
+.navbar {
+  width: 100%;
+  padding: 12px 20px;
+  background: linear-gradient(90deg, #ff6a00 0%, #ee0979 100%);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  color: #fff;
+  position: relative;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Top row: branding + hamburger */
+.nav-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Branding */
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.logo-bg {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.brand-title {
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #fff;
+  color: #ff6a00;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* Hamburger (always visible now) */
+.menu-toggle {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.6rem;
+  cursor: pointer;
+  margin-left: 12px;
+}
+
+/* Main navigation links */
+.main-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: 0;
+}
+
+/* Link styles */
+.main-links a,
+.help-menu a {
+  text-decoration: none;
+  color: #ff6a00;
+  background: #fff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  transition: transform 0.18s, background 0.18s, color 0.18s;
+}
+
+.main-links a:hover,
+.help-menu a:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(90deg,#43cea2 0%,#3492ef 100%);
+  color: #fff;
+}
+
+/* Help menu dropdown */
+.help-menu {
+  display: none;
+  position: absolute;
+  top: 64px;
+  right: 16px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  flex-direction: column;
+  gap: 8px;
+  min-width: 140px;
+  z-index: 1100;
+}
+
+.help-menu a {
+  color: #ff6a00;
+  background: transparent;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+/* Show when open */
+.help-menu.open {
+  display: flex;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .main-links {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+    padding: 0 12px;
+    flex-wrap: wrap;
+  }
+
+  .help-menu {
+    top: auto;
+    right: 16px;
+    bottom: 12px;
+  }
+}

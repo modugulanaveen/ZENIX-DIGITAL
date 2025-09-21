@@ -1,0 +1,94 @@
+
+.hero {
+  background: #ffe5e5; /* light red/pink */
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 16px;
+  margin-bottom: 40px;
+  box-shadow: 0 2px 16px rgba(255, 105, 97, 0.08);
+}
+
+.hero h1 {
+  color: #d7263d;
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #333;
+  font-size: 1.2rem;
+  margin-bottom: 24px;
+}
+
+.hero button {
+  background: linear-gradient(90deg, #ff7b7b 0%, #ffb3b3 100%);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 12px 32px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(215, 38, 61, 0.15);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.hero button:hover {
+  background: linear-gradient(90deg, #ff4d4d 0%, #ff7b7b 100%);
+  transform: scale(1.08);
+}
+
+/* Services Section */
+.services-section {
+  background: #ffe5e5; /* same light red as hero */
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 16px;
+}
+
+.services-section h1 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #d7263d;
+}
+
+.services-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 2px 8px rgba(215, 38, 61, 0.08);
+  padding: 30px;
+  width: 280px;
+  text-align: left;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card h2 {
+  color: #d7263d;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: #555;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(215, 38, 61, 0.15);
+}
+
+/* Responsive: stack cards on smaller screens */
+@media (max-width: 768px) {
+  .services-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
